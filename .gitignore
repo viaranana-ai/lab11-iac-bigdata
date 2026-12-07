@@ -5,3 +5,13 @@ crash.log
 .terraform.lock.hcl.backup
 data/
 .DS_Store
+
+# Airflow (generado en ejecución)
+airflow/logs/
+airflow/airflow.db
+airflow/airflow.cfg
+airflow/simple_auth_manager_passwords.json.generated
+airflow/standalone_admin_password.txt
+airflow/webserver_config.py
+airflow/**/__pycache__/
+airflow/airflow.db-*
